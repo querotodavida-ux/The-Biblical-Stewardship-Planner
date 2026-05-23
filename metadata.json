@@ -1,0 +1,6 @@
+{
+  "name": "The Financial Wisdom Planner",
+  "description": "A modern biblical financial stewardship app designed to organize provisions, prioritize debt payoff, score biblical budget integrity, and receive Solomon-grade theological financial counsel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
